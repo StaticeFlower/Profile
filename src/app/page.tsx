@@ -44,7 +44,7 @@ export default function Home() {
                 </div>
               </div>
               <h1 className="text-start font-semibold p-4 text-2xl">Phithak Room</h1>
-              <div className="p-4 -mt-5 ">ระบบขออนุมญาตใช้ห้องนอกเวลาเรียน<br />
+              <div className="p-4 -mt-5 ">ระบบขออนุญาตใช้ห้องนอกเวลาเรียน<br />
                 <span className="font-semibold text-lg inline-block mt-3">Stack</span><br />
                 <ul>
                   <li>Frontend : Next.js</li>
